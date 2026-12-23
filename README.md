@@ -6,7 +6,8 @@
 
 * Dev Sênior Java/Kotlin/Python
 * Finalizada: Pós em Arquitetura Cloud - FIAP ✅
-* Em andamento: Curso Security Engineer - CECyber
+* Em andamento: Curso Security Engineer - CECyber 
+* Leitura: Api security in Action | Secure By Design
 * Tempo de estudo viável: **~6h/semana**
 
 ---
