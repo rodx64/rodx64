@@ -227,24 +227,40 @@
 - [x] Autenticação e Controle de Acesso
 - [x] Documentação Eficaz de Projetos
 - [x] Tratamento de Logs e Observabilidade
-- [ ] Validação de Entrada
-- [ ] Criptografia
-- [ ] Testes Automatizados de Segurança
-- [ ] Threat Modeling
-- [ ] Prevenção à Fraudes
+- [x] Validação de Entrada
+- [x] Criptografia
+- [x] Testes Automatizados de Segurança
+- [x] Threat Modeling
+- [x] Prevenção à Fraudes
 
 ---
 
-### 🟦 FASE 02 — Trained - MÊS 11-2
+### 🟦 FASE 02 — Trained - MÊS 9-12
+- [x] Vulnerabilidades
+- [x] Segurança no Front-End
+- [x] Segurança no Back-End
+- [x] Segurança em APIs
+- [x] Segurança em Bancos de Dados
+- [x] Segurança em Mobile
+- [x] Segurança em Low-Code
 
 ---
-### 🟩 FASE 03 — Expert - MÊS 2–6
+
+### 🟩 FASE 03 — Expert - MÊS 12–4
+
+- [ ] Modelagem de Ameaças
+- [ ] Stride
+- [ ] Segurança Baseada em Risco
+- [ ] Resposta a Incidentes
+- [ ] Segurança em Arquiteturas Modernas
+- [ ] Compliance
 
 ---
-### 🟨 FASE 04 — Master - MÊS 6–11
-
+### 🟨 FASE 04 — Master - MÊS 4–9
+- [ ]
+- ...
 ---
 ## ✅ Resultado Esperado
 * Arquitetura Cloud sólida
-* Security Engineer (Foundation)
+* Security Engineer (AppSec)
 
