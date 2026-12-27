@@ -7,7 +7,7 @@
 * Dev Sênior Java/Kotlin/Python
 * Finalizada: Pós em Arquitetura Cloud - FIAP ✅
 * Em andamento: Curso Security Engineer - CECyber 
-* Leitura: Api security in Action | Secure By Design
+* Leitura: Api security in Action | Secure By Design | Threat Modeling: Designing for Security
 * Tempo de estudo viável: **~6h/semana**
 
 ---
@@ -249,7 +249,7 @@
 
 ### 🟩 FASE 03 — Expert - MÊS 12–4
 
-- [ ] Modelagem de Ameaças
+- [x] Modelagem de Ameaças
 - [ ] Stride
 - [ ] Segurança Baseada em Risco
 - [ ] Resposta a Incidentes
